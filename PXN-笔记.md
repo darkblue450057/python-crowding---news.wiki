@@ -1,40 +1,4 @@
 ## 0-新聞爬蟲相關知識
 ## 爬蟲知識鍊
-* html相關知識
-结构其实很简单，就是一个大框套着一个小框，一个小框再套着一个小小框，一般文本内容都是在最后的小框里。
+* [html基礎知識](https://mp.weixin.qq.com/s?src=11&timestamp=1620926287&ver=3066&signature=jnnDp*tCTEqnnbc5gTcDq-7XQQP8tYLEozOCHNOAQ7qT9jWfQK92NjRF9bP1u7Bz1noL5-s9l5vx3hRgMGGTpIN0KsBIlpV1NjoYyovOITYKqvrY-SrRSDPBys5NCh9w&new=1)
 
-前两行的
-
-图片
-
-<!DOCTYPE html>与<html>是固定写法，作用是将代码声明为HTML文档。
-
-<body>框表示主体信息，是最终展示在网页上的内容。<>包围起来的内容就是标签，例如，<body>读作body标签。通常写完<body>之后，最后得写一个</body>,表示一个框的闭合。
-
-如果网页出现乱码（乱码就是中文显示成奇怪的符号），可以把charset="utf-8"中的utf-8改成gbk，这是两种不同的中文格式，各个浏览器可能各有不同。
-
-1.3HTML基础知识
-
-1.标题<h>标签：
-
-标题是通过<h1> - <h6> 标签来定义的，一般格式为：<h1>标题内容</h1>。其中h1的字号最大，h6的字号最小。
-
-2.段落<p>标签：
-
-段落是通过标签 <p> 来定义的,一般格式为：<p>段落内容</p>。
-
-3.链接<a>标签：(定义链接)
-
-链接是通过标签 <a> 来定义的，一般格式为：<a href="链接地址">文本内容</a>。如果想在一个新的标签页里打开百度首页，而不是把原网页覆盖了话，只要在”链接地址”的后面加上target=_blank即可
-
-还有些常用的标签：定义表格的label标签、定义序号的<li>标签、定义图片的<img>标签、定义样式的<script>标签等
-
-4.区块：
-
-区块最主要的表现形式就是<div>**</div>格式了，例：可以看到每个新闻都被包围在一个叫做<div class ="result" id="*">***</div>的框里，更加学术的说法来讲，这个<div>**</div>其实起到了一个分区的作用，将百度新闻上这10条新闻分别放置了10个区域中。
-
-5.类（class）与 ID
-
-类 (class): class的写法就是写在框的类型后面，比如<h3 class="c-title">以及<div class="result" id="1">.
-
-ID：id的区分作用则更加每个class（类）可能相同，但是他们的id一般都不会相同
